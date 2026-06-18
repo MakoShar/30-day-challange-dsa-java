@@ -1,0 +1,403 @@
+
+30 DAYS JAVA DSA CHALLENGE
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+===================================
+
+VERSION: 1.0
+OWNER: Anoop Verma
+PROJECT TYPE: Learning Platform
+TARGET USERS: College Students, Placement Aspirants, Android Developers, Beginner Programmers
+
+==================================================
+1. PRODUCT OVERVIEW
+==================================================
+
+The 30 Days Java DSA Challenge is a structured learning platform inspired by Striver's A2Z Sheet.
+
+The objective is to guide students from basic arrays to advanced DSA topics through a daily roadmap, quizzes, coding challenges, notes, and progress tracking.
+
+Primary Goal:
+Help users become placement-ready in 30 days.
+
+Success Metrics:
+- Daily active users
+- Completion rate
+- Quiz pass rate
+- Number of completed roadmaps
+- Average streak length
+
+==================================================
+2. USER TYPES
+==================================================
+
+Guest User
+- Can browse landing page
+- Can open Day 1-30 pages
+- Can view theory and problems
+- Cannot save notes
+- Cannot track progress
+
+Registered User
+- Everything available to guests
+- Save notes
+- Track progress
+- Access dashboard
+- View quiz history
+- Maintain streak
+
+Admin
+- Manage content
+- Add quizzes
+- Edit roadmap
+- View analytics
+
+==================================================
+3. CORE FEATURES
+==================================================
+
+Feature 1: Landing Page
+
+Purpose:
+Convert visitors into registered users.
+
+Sections:
+- Hero
+- Roadmap Preview
+- Topics Covered
+- Testimonials
+- FAQ
+- CTA
+
+Buttons:
+- Start Challenge
+- Login
+- Register
+- View Roadmap
+
+--------------------------------------------------
+
+Feature 2: Day Learning Pages
+
+Pages:
+Day 1 through Day 30
+
+Each page contains:
+
+1. Hero Section
+2. Goal Section
+3. Theory Section
+4. Java Concepts
+5. Visual Explanations
+6. Implementations
+7. Practice Problems
+8. Quiz
+9. Notes
+10. Success Criteria
+11. Complete Button
+
+--------------------------------------------------
+
+Feature 3: Dashboard
+
+Purpose:
+Central learning hub.
+
+Sections:
+
+- User Profile
+- Current Day
+- Progress Percentage
+- Streak Counter
+- Quiz Scores
+- Notes Summary
+- Continue Learning
+
+Widgets:
+
+Progress Card
+Streak Card
+Quiz Card
+Roadmap Card
+
+==================================================
+4. ROADMAP STRUCTURE
+==================================================
+
+Day 1 Arrays
+Day 2 Hashing
+Day 3 Two Pointers
+Day 4 Sliding Window
+Day 5 Prefix Sum
+Day 6 Strings
+Day 7 Recursion
+Day 8 Linked List
+Day 9 Advanced Linked List
+Day 10 Stack
+Day 10.5 Bit Manipulation
+Day 11 Monotonic Stack
+Day 12 Queue & Deque
+Day 13 Binary Search
+Day 14 Binary Search Advanced
+Day 15 Trees
+Day 16 Assessment
+Day 17 Tree BFS
+Day 18 BST
+Day 19 Heap
+Day 20 Graph Basics
+Day 21 Graph Traversal
+Day 22 Graph Advanced
+Day 23 Greedy
+Day 24 DP Fundamentals
+Day 25 DP Intermediate
+Day 26 DP Advanced
+Day 27 Trie + Backtracking
+Day 28 DSU + Revision
+Day 29 Mock OA
+Day 30 Final Assessment
+
+==================================================
+5. QUIZ SYSTEM
+==================================================
+
+Each Day:
+
+10 Questions
+
+Question Types:
+
+- MCQ
+- MSQ
+
+Scoring:
+
+Correct:
++1
+
+Wrong:
+0
+
+Passing:
+70%
+
+Quiz Result:
+
+0-3 Beginner
+4-6 Learning
+7-8 Good
+9-10 Excellent
+
+==================================================
+6. NOTES SYSTEM
+==================================================
+
+Purpose:
+Store personal learning notes.
+
+Features:
+
+- Auto save
+- Markdown support
+- Edit notes
+- Delete notes
+
+Autosave Interval:
+
+5 seconds
+
+==================================================
+7. PROGRESS SYSTEM
+==================================================
+
+Completion Requirements:
+
+Option A
+Click Complete Button
+
+Option B
+Pass Quiz
+
+Stored Data:
+
+Current Day
+Completed Days
+Completion Percentage
+Last Active Date
+
+Progress Formula:
+
+completedDays / totalDays * 100
+
+==================================================
+8. AUTHENTICATION
+==================================================
+
+Firebase Authentication
+
+Methods:
+
+- Google Login
+- Email Login
+
+Required Fields:
+
+Name
+Email
+Password
+
+==================================================
+9. DATABASE DESIGN
+==================================================
+
+users
+    uid
+        profile
+            name
+            email
+            joinedAt
+
+        progress
+            currentDay
+            completedDays
+
+        notes
+            day1
+            day2
+
+        quiz
+            day1
+            day2
+
+        streak
+            current
+            highest
+
+==================================================
+10. PAGE LIST
+==================================================
+
+/
+/login
+/register
+/roadmap
+/dashboard
+
+/day-1-arrays
+/day-2-hashing
+...
+/day-30-final-assessment
+
+==================================================
+11. UI REQUIREMENTS
+==================================================
+
+Style:
+Modern
+Clean
+Minimal
+
+Inspired By:
+Striver A2Z Sheet
+LeetCode
+Notion
+
+Colors:
+
+Primary:
+#2563EB
+
+Dark:
+#1E3A8A
+
+Accent:
+#F59E0B
+
+Success:
+#22C55E
+
+Background:
+#F8FAFC
+
+==================================================
+12. RESPONSIVE REQUIREMENTS
+==================================================
+
+Desktop
+Laptop
+Tablet
+Mobile
+
+Breakpoints:
+
+1440px
+1024px
+768px
+480px
+
+==================================================
+13. ADMIN PANEL (PHASE 2)
+==================================================
+
+Admin Capabilities:
+
+- Add Day Content
+- Edit Problems
+- Create Quizzes
+- Manage Users
+- Analytics Dashboard
+
+==================================================
+14. ANALYTICS
+==================================================
+
+Track:
+
+- Daily Users
+- Completion Rate
+- Quiz Scores
+- Streaks
+- Most Difficult Topics
+
+==================================================
+15. FUTURE FEATURES
+==================================================
+
+Phase 2
+
+- Leaderboard
+- Community Discussion
+- AI Mentor
+- Mock Interviews
+- Resume Builder
+
+Phase 3
+
+- Android App
+- Coding Contest System
+- Company Wise Sheets
+- Interview Experiences
+
+==================================================
+16. MVP SCOPE
+==================================================
+
+Version 1.0 Must Include:
+
+✓ Landing Page
+
+✓ Day 1-30 Pages
+
+✓ Firebase Login
+
+✓ Dashboard
+
+✓ Notes
+
+✓ Progress Tracking
+
+✓ Quiz System
+
+✓ Responsive Design
+
+Anything outside this list should be postponed until after launch.
+
+END OF DOCUMENT

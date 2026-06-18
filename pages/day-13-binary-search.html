@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 13: Binary Search - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 13: Binary Search</h1>
+            <p class="mb-0">Master the most important interview algorithm.</p>
+        </div>
+    </section>
+
+    <div class="day-content">
+        <div class="container">
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Master the most important interview algorithm.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Study</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Binary Search</li>
+                        <li>Search Space</li>
+                        <li>Lower Bound</li>
+                        <li>Upper Bound</li>
+                    </ul>
+                    <h3>Time Complexity:</h3>
+                    <ul>
+                        <li>O(log n) - halves search space each iteration</li>
+                        <li>Requires sorted array</li>
+                    </ul>
+                    <h3>Template:</h3>
+                    <p>left = 0, right = n-1, while left <= right, mid = left + (right-left)/2</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-title">Iterative Binary Search</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Recursive Binary Search</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Binary Search</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/binary-search/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Search Insert Position</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/search-insert-position/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Guess Number Higher or Lower</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/guess-number-higher-or-lower/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🧪 Test</h2>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">First Bad Version</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/first-bad-version/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Find Peak Element</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/find-peak-element/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Search in Rotated Sorted Array</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/search-in-rotated-sorted-array/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <div id="quiz-container"></div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">You should instantly recognize:</p>
+                    <ul>
+                        <li>Sorted array</li>
+                        <li>Sorted answer space</li>
+                    </ul>
+                    <p class="mt-md font-semibold">as Binary Search hints.</p>
+                </div>
+            </div>
+
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 13 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="day-12-queue.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-14-binary-search-advanced.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        const DAY_ID = 13;
+        const DAY_TITLE = 'Binary Search';
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadQuiz(DAY_ID);
+            await loadNotes(DAY_ID);
+            await checkDayCompletion(DAY_ID);
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

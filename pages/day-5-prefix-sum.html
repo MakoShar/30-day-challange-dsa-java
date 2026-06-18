@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 5: Prefix Sum - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 5: Prefix Sum</h1>
+            <p class="mb-0">Learn how to answer range queries efficiently.</p>
+        </div>
+    </section>
+
+    <div class="day-content">
+        <div class="container">
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Learn how to answer range queries efficiently.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Study</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Prefix arrays</li>
+                        <li>Range sum formula</li>
+                    </ul>
+                    <h3>Time Complexity:</h3>
+                    <ul>
+                        <li>Precomputation: O(n)</li>
+                        <li>Range query: O(1)</li>
+                        <li>Without prefix sum: O(n) per query</li>
+                    </ul>
+                    <h3>Formula:</h3>
+                    <p>Sum from index i to j = prefix[j+1] - prefix[i]</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-title">Prefix sum array</div>
+                        <p>Build prefix sum array from given array.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Range sum query</div>
+                        <p>Answer multiple range sum queries efficiently.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Range Sum Query - Immutable</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/range-sum-query-immutable/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Find Pivot Index</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/find-pivot-index/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🧪 Test</h2>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Subarray Sum Equals K</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/subarray-sum-equals-k/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Continuous Subarray Sum</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/continuous-subarray-sum/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <div id="quiz-container"></div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">You should immediately think:</p>
+                    <p class="font-semibold">"Can I precompute information?"</p>
+                </div>
+            </div>
+
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 5 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="day-4-sliding-window.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-6-strings.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        const DAY_ID = 5;
+        const DAY_TITLE = 'Prefix Sum';
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadQuiz(DAY_ID);
+            await loadNotes(DAY_ID);
+            await checkDayCompletion(DAY_ID);
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

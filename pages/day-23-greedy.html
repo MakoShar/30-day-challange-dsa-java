@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 23: Greedy Algorithms - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 23: Greedy Algorithms</h1>
+            <p class="mb-0">Learn when making the locally best choice leads to the globally best answer.</p>
+        </div>
+    </section>
+
+    <div class="day-content">
+        <div class="container">
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Learn when making the locally best choice leads to the globally best answer.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Study (45–60 min)</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Greedy Choice Property</li>
+                        <li>Local vs Global Optimum</li>
+                        <li>Sorting + Greedy</li>
+                    </ul>
+                    <h3>Recognize:</h3>
+                    <ul>
+                        <li>Interval Problems</li>
+                        <li>Scheduling Problems</li>
+                        <li>Resource Allocation Problems</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-title">Activity Selection</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Job Scheduling (Basic)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Assign Cookies</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/assign-cookies/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Lemonade Change</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/lemonade-change/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Jump Game</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/jump-game/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🧪 Test (Important Questions)</h2>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Gas Station</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/gas-station/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Non-overlapping Intervals</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/non-overlapping-intervals/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Partition Labels</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/partition-labels/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <div id="quiz-container"></div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">When you see:</p>
+                    <ul>
+                        <li>Maximize</li>
+                        <li>Minimize</li>
+                        <li>Schedule</li>
+                        <li>Intervals</li>
+                    </ul>
+                    <p class="mt-md font-semibold">Think: Greedy</p>
+                </div>
+            </div>
+
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 23 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="day-22-graph-advanced.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-24-dp-fundamentals.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        const DAY_ID = 23;
+        const DAY_TITLE = 'Greedy Algorithms';
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadQuiz(DAY_ID);
+            await loadNotes(DAY_ID);
+            await checkDayCompletion(DAY_ID);
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

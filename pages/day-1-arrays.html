@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 1: Arrays Fundamentals - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <!-- Navigation -->
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 1: Arrays Fundamentals</h1>
+            <p class="mb-0">Understand what arrays are and how they are used to store and access data efficiently.</p>
+        </div>
+    </section>
+
+    <!-- Day Content -->
+    <div class="day-content">
+        <div class="container">
+            <!-- Goal Section -->
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Understand what arrays are and how they are used to store and access data efficiently.</p>
+                </div>
+            </div>
+
+            <!-- Theory Section -->
+            <div class="section-card">
+                <h2>📚 Study (45-60 min)</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Array declaration</li>
+                        <li>Array initialization</li>
+                        <li>Traversal</li>
+                        <li>Insertion</li>
+                        <li>Deletion</li>
+                        <li>Time Complexity of array operations</li>
+                        <li>Static vs Dynamic Arrays</li>
+                        <li>Why ArrayList exists</li>
+                    </ul>
+
+                    <h3>Java Concepts:</h3>
+                    <div class="java-concept">
+                        <code>int[]</code>
+                    </div>
+                    <div class="java-concept">
+                        <code>ArrayList&lt;Integer&gt;</code>
+                    </div>
+
+                    <h3>Time Complexity:</h3>
+                    <ul>
+                        <li><strong>Access by index:</strong> O(1)</li>
+                        <li><strong>Search:</strong> O(n)</li>
+                        <li><strong>Insertion at end:</strong> O(1) amortized</li>
+                        <li><strong>Insertion at beginning:</strong> O(n)</li>
+                        <li><strong>Deletion:</strong> O(n)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Practice Section -->
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <p class="mb-lg">Implement from scratch:</p>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Traverse an array</div>
+                        </div>
+                        <p>Print all elements of an array using a loop.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Find maximum element</div>
+                        </div>
+                        <p>Find the maximum value in an array.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Find minimum element</div>
+                        </div>
+                        <p>Find the minimum value in an array.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Reverse an array</div>
+                        </div>
+                        <p>Reverse the elements of an array in-place.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Rotate an array by K positions</div>
+                        </div>
+                        <p>Rotate array elements to the right by K positions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Platform -->
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Running Sum of 1D Array</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Prefix Sum</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/running-sum-of-1d-array/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Richest Customer Wealth</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Matrix</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/richest-customer-wealth/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Find Pivot Index</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Prefix Sum</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/find-pivot-index/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+
+                <h3>HackerRank:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Arrays DS</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: HackerRank</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Reverse</span>
+                    </div>
+                    <a href="https://www.hackerrank.com/challenges/arrays-ds/problem" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">2D Array DS</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: HackerRank</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Matrix</span>
+                    </div>
+                    <a href="https://www.hackerrank.com/challenges/2d-array-ds/problem" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <!-- Test Section -->
+            <div class="section-card">
+                <h2>🧪 Test (Important Questions)</h2>
+                <p class="mb-lg">Without looking at notes:</p>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Two Sum</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Hash Table</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/two-sum/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Best Time to Buy and Sell Stock</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Dynamic Programming</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Contains Duplicate</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Hash Table</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/contains-duplicate/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <!-- Quiz Section -->
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <p class="mb-lg">Test your understanding with 10 questions (Passing: 70%)</p>
+                <div id="quiz-container">
+                    <!-- Quiz questions will be loaded by JavaScript -->
+                </div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <!-- Notes Section -->
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <p class="mb-md">Save your personal notes for this day (Auto-saves every 5 seconds)</p>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <!-- Success Criteria -->
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">You should be able to:</p>
+                    <ul>
+                        <li>Explain array complexity</li>
+                        <li>Traverse arrays without help</li>
+                        <li>Solve Two Sum in under 15 minutes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Complete Section -->
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <p class="mb-lg text-secondary">Once you've completed all the tasks and passed the quiz, mark this day as complete to unlock the next day.</p>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 1 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="navigation-buttons">
+                <button class="btn btn-secondary nav-btn" disabled>← Previous Day</button>
+                <a href="day-2-hashing.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        // Day-specific configuration
+        const DAY_ID = 1;
+        const DAY_TITLE = 'Arrays Fundamentals';
+
+        // Initialize day page
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Load quiz
+            await loadQuiz(DAY_ID);
+
+            // Load notes
+            await loadNotes(DAY_ID);
+
+            // Check completion status
+            await checkDayCompletion(DAY_ID);
+
+            // Setup notes auto-save
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

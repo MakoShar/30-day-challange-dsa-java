@@ -1,0 +1,287 @@
+
+30 DAYS JAVA DSA CHALLENGE
+PROJECT ARCHITECTURE DOCUMENT
+================================
+
+PROJECT GOAL
+------------
+Build a modern web platform inspired by Striver's A2Z DSA Sheet.
+
+Users should be able to:
+- Learn Java DSA through a structured 30-day roadmap
+- Track daily progress
+- Save personal notes
+- Complete quizzes
+- Unlock next days through completion criteria
+- Access all learning content publicly
+- Use a dashboard after login to monitor progress
+
+TECH STACK
+----------
+Frontend:
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+
+Backend Services:
+- Firebase Authentication
+- Firestore Database
+- Firebase Hosting (optional)
+
+DESIGN PHILOSOPHY
+-----------------
+Inspired by:
+https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z
+
+Key ideas:
+- Topic-based learning
+- Progress tracking
+- Problem-first approach
+- Placement-focused preparation
+- Clean and modern UI
+
+PROJECT STRUCTURE
+-----------------
+
+project-root/
+
+│
+├── index.html
+│
+├── pages/
+│   ├── day-1-arrays.html
+│   ├── day-2-hashing.html
+│   ├── day-3-two-pointers.html
+│   ├── day-4-sliding-window.html
+│   ├── day-5-prefix-sum.html
+│   ├── day-6-strings.html
+│   ├── day-7-recursion.html
+│   ├── day-8-linked-list.html
+│   ├── day-9-advanced-linked-list.html
+│   ├── day-10-stack.html
+│   ├── day-10-5-bit-manipulation.html
+│   ├── day-11-monotonic-stack.html
+│   ├── day-12-queue.html
+│   ├── day-13-binary-search.html
+│   ├── day-14-binary-search-advanced.html
+│   ├── day-15-trees.html
+│   ├── day-16-assessment.html
+│   ├── day-17-tree-bfs.html
+│   ├── day-18-bst.html
+│   ├── day-19-heap.html
+│   ├── day-20-graph-basics.html
+│   ├── day-21-graph-traversal.html
+│   ├── day-22-graph-advanced.html
+│   ├── day-23-greedy.html
+│   ├── day-24-dp-fundamentals.html
+│   ├── day-25-dp-intermediate.html
+│   ├── day-26-dp-advanced.html
+│   ├── day-27-trie-backtracking.html
+│   ├── day-28-dsu.html
+│   ├── day-29-mock-oa.html
+│   └── day-30-final-assessment.html
+│
+├── dashboard/
+│   └── dashboard.html
+│
+├── auth/
+│   ├── login.html
+│   └── register.html
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── logos/
+│
+├── css/
+│   ├── global.css
+│   ├── landing.css
+│   ├── dashboard.css
+│   ├── auth.css
+│   └── day.css
+│
+├── js/
+│   ├── firebase.js
+│   ├── auth.js
+│   ├── progress.js
+│   ├── dashboard.js
+│   ├── quiz.js
+│   └── notes.js
+│
+└── docs/
+
+DAY PAGE STRUCTURE
+------------------
+
+Each day contains:
+
+1. Hero Section
+2. Learning Goal
+3. Theory
+4. Visual Explanation
+5. Java Concepts
+6. Implementations
+7. Practice Problems
+8. Quiz
+9. Notes
+10. Success Criteria
+11. Complete Day Button
+
+DAY FLOW
+--------
+
+User opens Day Page
+        ↓
+Reads Theory
+        ↓
+Completes Implementations
+        ↓
+Solves Practice Problems
+        ↓
+Attempts Quiz
+        ↓
+Marks Day Complete
+        ↓
+Progress Saved to Firebase
+
+PUBLIC VS PROTECTED PAGES
+-------------------------
+
+Public:
+- Landing page
+- Day 1 to Day 30
+- Roadmap
+- About
+
+Protected:
+- Dashboard
+- Notes sync
+- Progress tracking
+- Quiz history
+
+FIREBASE FEATURES
+-----------------
+
+Authentication:
+- Google Login
+- Email Login
+
+Firestore:
+- User Progress
+- Notes
+- Quiz Scores
+
+DATABASE STRUCTURE
+------------------
+
+users
+    uid
+        profile
+            name
+            email
+
+        progress
+            day1: true
+            day2: false
+
+        notes
+            day1: "..."
+            day2: "..."
+
+        quiz
+            day1
+                score: 8
+            day2
+                score: 6
+
+DASHBOARD FEATURES
+------------------
+
+Dashboard shows:
+
+- Total Progress
+- Current Day
+- Streak
+- Quiz Scores
+- Notes Count
+- Continue Learning Button
+
+QUIZ SYSTEM
+-----------
+
+Each day includes:
+
+10 Questions
+
+Question Types:
+- MCQ
+- MSQ
+
+Passing Score:
+70%
+
+If passed:
+- Mark topic mastered
+
+PROBLEM SECTION FORMAT
+----------------------
+
+Each problem card contains:
+
+- Problem Name
+- Difficulty
+- Platform
+- Tags
+- Solve Button
+
+Example:
+
+Running Sum of 1D Array
+Difficulty: Easy
+Platform: LeetCode
+
+UI DESIGN SYSTEM
+----------------
+
+Primary:
+#2563EB
+
+Dark:
+#1E3A8A
+
+Accent:
+#F59E0B
+
+Success:
+#22C55E
+
+Background:
+#F8FAFC
+
+FUTURE FEATURES
+---------------
+
+Phase 2:
+
+- Leaderboard
+- Daily Streaks
+- Community Notes
+- Discussion Section
+- AI Hint Generator
+- Interview Tracker
+- Contest Mode
+
+FINAL PRODUCT VISION
+--------------------
+
+The platform should feel like:
+
+Striver Sheet
++ Progress Tracking
++ Firebase Authentication
++ Daily Quizzes
++ Personal Notes
++ Placement Preparation
+
+Goal:
+Create one of the best Java DSA challenge platforms for students preparing for internships and placements.

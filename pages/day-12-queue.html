@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 12: Queue & Deque - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 12: Queue & Deque</h1>
+            <p class="mb-0">Understand FIFO processing and sliding window optimization.</p>
+        </div>
+    </section>
+
+    <div class="day-content">
+        <div class="container">
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Understand FIFO processing and sliding window optimization.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Study</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Queue</li>
+                        <li>Circular Queue</li>
+                        <li>Deque (Double-ended Queue)</li>
+                        <li>Queue Applications</li>
+                    </ul>
+                    <h3>Java:</h3>
+                    <div class="java-concept">
+                        <code>Queue&lt;Integer&gt;</code>
+                    </div>
+                    <div class="java-concept">
+                        <code>LinkedList&lt;Integer&gt;</code>
+                    </div>
+                    <div class="java-concept">
+                        <code>Deque&lt;Integer&gt;</code>
+                    </div>
+                    <div class="java-concept">
+                        <code>ArrayDeque&lt;Integer&gt;</code>
+                    </div>
+                    <h3>FIFO Principle:</h3>
+                    <p>First In First Out - the first element added is the first one removed</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-title">Queue using Array</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Queue using Linked List</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Circular Queue</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Number of Recent Calls</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/number-of-recent-calls/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Implement Queue using Stacks</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/implement-queue-using-stacks/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🧪 Test</h2>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Dota2 Senate</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/dota2-senate/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Sliding Window Maximum</div>
+                        <span class="problem-difficulty hard">Hard</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/sliding-window-maximum/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Design Circular Queue</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/design-circular-queue/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <div id="quiz-container"></div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">You should recognize:</p>
+                    <ul>
+                        <li>Scheduling</li>
+                        <li>Task processing</li>
+                        <li>Sliding windows</li>
+                    </ul>
+                    <p class="mt-md font-semibold">as Queue/Deque problems.</p>
+                </div>
+            </div>
+
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 12 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="day-11-monotonic-stack.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-13-binary-search.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        const DAY_ID = 12;
+        const DAY_TITLE = 'Queue & Deque';
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadQuiz(DAY_ID);
+            await loadNotes(DAY_ID);
+            await checkDayCompletion(DAY_ID);
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

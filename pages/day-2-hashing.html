@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2: Hashing - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <!-- Navigation -->
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 2: Hashing</h1>
+            <p class="mb-0">Learn how HashMap and HashSet reduce time complexity.</p>
+        </div>
+    </section>
+
+    <!-- Day Content -->
+    <div class="day-content">
+        <div class="container">
+            <!-- Goal Section -->
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Learn how HashMap and HashSet reduce time complexity.</p>
+                </div>
+            </div>
+
+            <!-- Theory Section -->
+            <div class="section-card">
+                <h2>📚 Study</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Hashing concept</li>
+                        <li>Hash collisions</li>
+                        <li>HashMap</li>
+                        <li>HashSet</li>
+                        <li>Frequency counting</li>
+                    </ul>
+
+                    <h3>Java Concepts:</h3>
+                    <div class="java-concept">
+                        <code>HashMap&lt;Integer, Integer&gt;</code>
+                    </div>
+                    <div class="java-concept">
+                        <code>HashSet&lt;Integer&gt;</code>
+                    </div>
+
+                    <h3>Time Complexity:</h3>
+                    <ul>
+                        <li><strong>Insert:</strong> O(1) average</li>
+                        <li><strong>Delete:</strong> O(1) average</li>
+                        <li><strong>Search:</strong> O(1) average</li>
+                        <li><strong>Worst case:</strong> O(n) due to collisions</li>
+                    </ul>
+
+                    <h3>When to Use Hashing:</h3>
+                    <ul>
+                        <li>Frequency counting problems</li>
+                        <li>Lookup problems</li>
+                        <li>Duplicate detection</li>
+                        <li>When you need O(1) access</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Practice Section -->
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <p class="mb-lg">Implement:</p>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Character frequency counter</div>
+                        </div>
+                        <p>Count the frequency of each character in a string using HashMap.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Number frequency counter</div>
+                        </div>
+                        <p>Count the frequency of each number in an array.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-title">Duplicate checker</div>
+                        </div>
+                        <p>Check if an array contains duplicates using HashSet.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Platform -->
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Valid Anagram</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">String</span>
+                        <span class="problem-tag">Hash Table</span>
+                        <span class="problem-tag">Sorting</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/valid-anagram/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Happy Number</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Hash Table</span>
+                        <span class="problem-tag">Math</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/happy-number/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Intersection of Two Arrays</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Hash Table</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/intersection-of-two-arrays/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+
+                <h3>HackerRank:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">HashSet examples</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: HackerRank</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">HashSet</span>
+                        <span class="problem-tag">Java</span>
+                    </div>
+                    <a href="https://www.hackerrank.com/challenges/java-hashset/problem" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <!-- Test Section -->
+            <div class="section-card">
+                <h2>🧪 Test</h2>
+                <p class="mb-lg">Without looking at notes:</p>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Two Sum (HashMap solution)</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Hash Table</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/two-sum/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">First Unique Character</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">String</span>
+                        <span class="problem-tag">Hash Table</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/first-unique-character-in-a-string/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Longest Consecutive Sequence</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <div class="problem-platform">Platform: LeetCode</div>
+                    <div class="problem-tags">
+                        <span class="problem-tag">Array</span>
+                        <span class="problem-tag">Hash Table</span>
+                        <span class="problem-tag">Union Find</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/longest-consecutive-sequence/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <!-- Quiz Section -->
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <p class="mb-lg">Test your understanding with 10 questions (Passing: 70%)</p>
+                <div id="quiz-container">
+                    <!-- Quiz questions will be loaded by JavaScript -->
+                </div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <!-- Notes Section -->
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <p class="mb-md">Save your personal notes for this day (Auto-saves every 5 seconds)</p>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <!-- Success Criteria -->
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">You should immediately recognize:</p>
+                    <ul>
+                        <li>Frequency problems</li>
+                        <li>Lookup problems</li>
+                        <li>Duplicate detection problems</li>
+                    </ul>
+                    <p class="mt-md font-semibold">as HashMap problems.</p>
+                </div>
+            </div>
+
+            <!-- Complete Section -->
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <p class="mb-lg text-secondary">Once you've completed all the tasks and passed the quiz, mark this day as complete to unlock the next day.</p>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 2 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="navigation-buttons">
+                <a href="day-1-arrays.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-3-two-pointers.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        // Day-specific configuration
+        const DAY_ID = 2;
+        const DAY_TITLE = 'Hashing';
+
+        // Initialize day page
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Load quiz
+            await loadQuiz(DAY_ID);
+
+            // Load notes
+            await loadNotes(DAY_ID);
+
+            // Check completion status
+            await checkDayCompletion(DAY_ID);
+
+            // Setup notes auto-save
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

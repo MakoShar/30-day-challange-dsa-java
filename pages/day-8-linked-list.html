@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 8: Linked List Basics - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 8: Linked List Basics</h1>
+            <p class="mb-0">Understand dynamic memory structures and pointer-based thinking.</p>
+        </div>
+    </section>
+
+    <div class="day-content">
+        <div class="container">
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Understand dynamic memory structures and pointer-based thinking.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Study</h2>
+                <div class="theory-content">
+                    <h3>Learn:</h3>
+                    <ul>
+                        <li>Node</li>
+                        <li>Head</li>
+                        <li>Tail</li>
+                        <li>Traversal</li>
+                        <li>Insertion</li>
+                        <li>Deletion</li>
+                    </ul>
+                    <h3>Java Concepts:</h3>
+                    <div class="java-concept">
+                        <code>class ListNode {
+    int val;
+    ListNode next;
+}</code>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <p class="mb-lg">Create your own Linked List class.</p>
+                <div class="grid grid-2">
+                    <div class="problem-card">
+                        <div class="problem-title">Insert at Beginning</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Insert at End</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Delete Node</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Search Node</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Print List</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🎮 Practice Platform</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Linked List Cycle</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/linked-list-cycle/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Middle of the Linked List</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/middle-of-the-linked-list/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <h3>HackerRank:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Insert a Node at the Tail of a Linked List</div>
+                    </div>
+                    <a href="https://www.hackerrank.com/challenges/insert-a-node-at-the-tail-of-a-linked-list/problem" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Delete a Node</div>
+                    </div>
+                    <a href="https://www.hackerrank.com/challenges/delete-a-node-from-a-linked-list/problem" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🧪 Test</h2>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Reverse Linked List</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/reverse-linked-list/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Middle of the Linked List</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/middle-of-the-linked-list/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Linked List Cycle</div>
+                        <span class="problem-difficulty easy">Easy</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/linked-list-cycle/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <div id="quiz-container"></div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p class="font-semibold">You should be able to write a Linked List from memory.</p>
+                </div>
+            </div>
+
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 8 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="day-7-recursion.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-9-advanced-linked-list.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        const DAY_ID = 8;
+        const DAY_TITLE = 'Linked List Basics';
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadQuiz(DAY_ID);
+            await loadNotes(DAY_ID);
+            await checkDayCompletion(DAY_ID);
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

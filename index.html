@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Days Java DSA Challenge - Master Data Structures & Algorithms</title>
+    <link rel="stylesheet" href="css/global.css">
+    <style>
+        /* Landing Page Specific Styles */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: var(--spacing-2xl) 0;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: var(--font-size-4xl);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .hero p {
+            font-size: var(--font-size-xl);
+            opacity: 0.9;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-md);
+            flex-wrap: wrap;
+        }
+
+        .hero-buttons .btn {
+            padding: var(--spacing-md) var(--spacing-xl);
+            font-size: var(--font-size-lg);
+        }
+
+        .section {
+            padding: var(--spacing-2xl) 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .section-title h2 {
+            font-size: var(--font-size-3xl);
+            color: var(--primary);
+        }
+
+        .topic-card {
+            text-align: center;
+            padding: var(--spacing-lg);
+            transition: transform var(--transition-base);
+        }
+
+        .topic-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .topic-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .roadmap-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .day-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: var(--spacing-md);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .day-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px var(--shadow);
+        }
+
+        .day-number {
+            font-size: var(--font-size-sm);
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .day-title {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .testimonial-card {
+            background: var(--surface);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--spacing-md);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: var(--spacing-md);
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding: var(--spacing-md);
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-item.active .faq-question {
+            background-color: var(--background);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: var(--spacing-lg);
+        }
+
+        .stat-number {
+            font-size: var(--font-size-3xl);
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            margin-top: var(--spacing-xs);
+        }
+
+        .navbar {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: var(--spacing-md) 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: var(--font-size-2xl);
+            }
+
+            .hero p {
+                font-size: var(--font-size-base);
+            }
+
+            .navbar-content {
+                flex-direction: column;
+                gap: var(--spacing-md);
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="logo">30 Days DSA</div>
+            <div class="nav-links">
+                <a href="#roadmap">Roadmap</a>
+                <a href="#topics">Topics</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+                <a href="auth/login.html" class="btn btn-outline btn-sm">Login</a>
+                <a href="auth/register.html" class="btn btn-primary btn-sm">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="text-center">
+                <h1>Master Java DSA in 30 Days</h1>
+                <p>A structured learning path inspired by Striver's A2Z Sheet. From Arrays to Advanced DP, become placement-ready with daily challenges, quizzes, and progress tracking.</p>
+                <div class="hero-buttons justify-center">
+                    <a href="pages/day-1-arrays.html" class="btn btn-success">Start Challenge</a>
+                    <a href="auth/register.html" class="btn btn-secondary" style="color: white; border-color: white;">Sign Up Free</a>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">30</div>
+                        <div class="stat-label">Days</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Problems</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">300</div>
+                        <div class="stat-label">Quiz Questions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Free</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Preview -->
+    <section class="section" id="roadmap">
+        <div class="container">
+            <div class="section-title">
+                <h2>30-Day Roadmap</h2>
+                <p class="text-secondary">A carefully crafted journey from basics to advanced topics</p>
+            </div>
+            <div class="roadmap-preview">
+                <div class="day-card" onclick="window.location.href='pages/day-1-arrays.html'">
+                    <div class="day-number">Day 1</div>
+                    <div class="day-title">Arrays Fundamentals</div>
+                </div>
+                <div class="day-card" onclick="window.location.href='pages/day-2-hashing.html'">
+                    <div class="day-number">Day 2</div>
+                    <div class="day-title">Hashing</div>
+                </div>
+                <div class="day-card" onclick="window.location.href='pages/day-3-two-pointers.html'">
+                    <div class="day-number">Day 3</div>
+                    <div class="day-title">Two Pointers</div>
+                </div>
+                <div class="day-card" onclick="window.location.href='pages/day-4-sliding-window.html'">
+                    <div class="day-number">Day 4</div>
+                    <div class="day-title">Sliding Window</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 5</div>
+                    <div class="day-title">Prefix Sum</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 6</div>
+                    <div class="day-title">Strings</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 7</div>
+                    <div class="day-title">Recursion</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 8</div>
+                    <div class="day-title">Linked List Basics</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 15</div>
+                    <div class="day-title">Trees Fundamentals</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 20</div>
+                    <div class="day-title">Graph Basics</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 24</div>
+                    <div class="day-title">DP Fundamentals</div>
+                </div>
+                <div class="day-card">
+                    <div class="day-number">Day 30</div>
+                    <div class="day-title">Final Assessment</div>
+                </div>
+            </div>
+            <div class="text-center mt-lg">
+                <a href="#" class="btn btn-outline">View Full Roadmap</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Covered -->
+    <section class="section" id="topics" style="background-color: var(--background);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Topics You'll Master</h2>
+                <p class="text-secondary">Comprehensive coverage of all essential DSA topics</p>
+            </div>
+            <div class="grid grid-4">
+                <div class="card topic-card">
+                    <div class="topic-icon">📊</div>
+                    <h3>Arrays & Strings</h3>
+                    <p class="text-secondary">Foundation of data structures</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">🔗</div>
+                    <h3>Linked Lists</h3>
+                    <p class="text-secondary">Dynamic data structures</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">🌳</div>
+                    <h3>Trees & BST</h3>
+                    <p class="text-secondary">Hierarchical structures</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">🕸️</div>
+                    <h3>Graphs</h3>
+                    <p class="text-secondary">Complex relationships</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">📈</div>
+                    <h3>Dynamic Programming</h3>
+                    <p class="text-secondary">Optimization techniques</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">🔍</div>
+                    <h3>Binary Search</h3>
+                    <p class="text-secondary">Efficient searching</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">📚</div>
+                    <h3>Stacks & Queues</h3>
+                    <p class="text-secondary">LIFO & FIFO operations</p>
+                </div>
+                <div class="card topic-card">
+                    <div class="topic-icon">🎯</div>
+                    <h3>Greedy Algorithms</h3>
+                    <p class="text-secondary">Optimal choices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Students Say</h2>
+                <p class="text-secondary">Join thousands of successful learners</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"This structured approach helped me crack my Amazon interview. The daily quizzes kept me accountable!"</p>
+                    <p class="testimonial-author">- Rahul S., Software Engineer</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Finally, a DSA roadmap that actually works. Went from knowing nothing to solving medium problems in 30 days."</p>
+                    <p class="testimonial-author">- Priya M., College Student</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The progress tracking feature is amazing. I could see my improvement day by day."</p>
+                    <p class="testimonial-author">- Amit K., Placement Aspirant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="background-color: var(--background);">
+        <div class="container container-sm">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Is this completely free?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes! The entire 30-day challenge is completely free. No hidden costs or premium tiers.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Do I need prior programming experience?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Basic knowledge of Java is recommended. If you know variables, loops, and functions, you're ready to start!
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    How much time should I dedicate daily?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    We recommend 2-3 hours per day for optimal results. However, you can go at your own pace.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Can I access the content without signing up?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Yes! All learning content is publicly accessible. Sign up only if you want to track progress and save notes.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    What happens after 30 days?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    You'll have a strong foundation in DSA and be ready for placement interviews. You can then focus on mock interviews and medium-level problems.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div class="container">
+            <div class="card text-center" style="padding: var(--spacing-2xl);">
+                <h2 style="color: var(--primary);">Ready to Start Your DSA Journey?</h2>
+                <p class="text-secondary mb-lg">Join thousands of students who have transformed their coding skills</p>
+                <div class="flex justify-center gap-md">
+                    <a href="pages/day-1-arrays.html" class="btn btn-primary btn-lg">Start Day 1</a>
+                    <a href="auth/register.html" class="btn btn-outline btn-lg">Create Account</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--primary-dark); color: white; padding: var(--spacing-xl) 0;">
+        <div class="container">
+            <div class="grid grid-4">
+                <div>
+                    <h3 style="color: white;">30 Days DSA</h3>
+                    <p style="opacity: 0.8;">Master Data Structures & Algorithms in 30 days</p>
+                </div>
+                <div>
+                    <h4 style="color: white;">Quick Links</h4>
+                    <ul style="list-style: none; opacity: 0.8;">
+                        <li><a href="#" style="color: white;">Roadmap</a></li>
+                        <li><a href="#" style="color: white;">Topics</a></li>
+                        <li><a href="#" style="color: white;">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: white;">Resources</h4>
+                    <ul style="list-style: none; opacity: 0.8;">
+                        <li><a href="#" style="color: white;">LeetCode</a></li>
+                        <li><a href="#" style="color: white;">HackerRank</a></li>
+                        <li><a href="#" style="color: white;">GeeksforGeeks</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: white;">Connect</h4>
+                    <ul style="list-style: none; opacity: 0.8;">
+                        <li><a href="#" style="color: white;">GitHub</a></li>
+                        <li><a href="#" style="color: white;">Twitter</a></li>
+                        <li><a href="#" style="color: white;">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-xl" style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: var(--spacing-lg); opacity: 0.8;">
+                <p>&copy; 2024 30 Days DSA Challenge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            faqItem.classList.toggle('active');
+            const span = element.querySelector('span');
+            span.textContent = faqItem.classList.contains('active') ? '-' : '+';
+        }
+    </script>
+</body>
+</html>

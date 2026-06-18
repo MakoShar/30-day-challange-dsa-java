@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Days DSA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>30 Days DSA in Java</h1>
+        <button id="loginBtn">Login/Sign Up</button>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Study Topic</a></li>
+            <li><a href="#">Goal</a></li>
+            <li><a href="#">Learn</a></li>
+            <li><a href="#">Practice</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="dailyContent">
+            <!-- Daily content will be displayed here -->
+        </section>
+        <section id="quizSection">
+            <!-- Quiz section will be displayed here -->
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 30 Days DSA</p>
+    </footer>
+    <script src="https://www.gstatic.com/firebasejs/12.15.0/firebase-app.js"></script>
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.15.0/firebase-app.js";
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyBWXerN4sX4N8bmemEeQusTohH_eFl7ugo",
+            authDomain: "dsa-in-java-e1510.firebaseapp.com",
+            projectId: "dsa-in-java-e1510",
+            storageBucket: "dsa-in-java-e1510.firebasestorage.app",
+            messagingSenderId: "136835507730",
+            appId: "1:136835507730:web:071615b1c9fb23b6cd1acb"
+        };
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+    </script>
+    <script src="scripts.js"></script>
+</body>
+</html>

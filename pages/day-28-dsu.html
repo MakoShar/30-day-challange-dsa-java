@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 28: Union Find (DSU) + Weak Topic Revision - 30 Days DSA Challenge</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/day.css">
+</head>
+<body class="day-container">
+    <nav class="day-nav">
+        <div class="container">
+            <div class="flex justify-between items-center">
+                <div class="logo">30 Days DSA</div>
+                <div class="flex items-center gap-md">
+                    <a href="../dashboard/dashboard.html" class="btn btn-outline btn-sm">Dashboard</a>
+                    <a href="../index.html" class="btn btn-secondary btn-sm">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="day-hero">
+        <div class="container">
+            <h1>Day 28: Union Find (DSU) + Weak Topic Revision</h1>
+            <p class="mb-0">Learn a powerful graph technique and strengthen your weakest area before final assessments.</p>
+        </div>
+    </section>
+
+    <div class="day-content">
+        <div class="container">
+            <div class="section-card">
+                <h2>🎯 Goal</h2>
+                <div class="goal-box">
+                    <p>Learn a powerful graph technique used in connectivity problems and strengthen your weakest area before the final mock assessments. This day acts as a buffer day to maximize your placement readiness.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Part A: Union Find (DSU)</h2>
+                <div class="theory-content">
+                    <h3>Goal</h3>
+                    <p>Learn how to efficiently manage connected components.</p>
+                    <h3>Learn (45–60 min):</h3>
+                    <ul>
+                        <li>Parent Array</li>
+                        <li>Find Operation</li>
+                        <li>Union Operation</li>
+                        <li>Path Compression</li>
+                        <li>Union by Rank / Size</li>
+                    </ul>
+                    <h3>Understand:</h3>
+                    <p>DSU answers "Are these nodes connected?" very efficiently.</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>💻 Practice (Implementation)</h2>
+                <p class="mb-lg">Implement from scratch:</p>
+                <div class="java-concept">
+                    <code>class DSU {
+    int[] parent;
+    int[] rank;
+    int find(int x)
+    void union(int x, int y)
+}</code>
+                </div>
+                <div class="grid grid-2 mt-lg">
+                    <div class="problem-card">
+                        <div class="problem-title">Basic DSU</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Path Compression</div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-title">Union by Rank</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🎮 Practice Platform (DSU)</h2>
+                <h3>LeetCode:</h3>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Number of Connected Components in an Undirected Graph</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Redundant Connection</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/redundant-connection/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>🧪 Test (Important Questions)</h2>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Accounts Merge</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/accounts-merge/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <div class="problem-title">Number of Provinces (DSU Approach)</div>
+                        <span class="problem-difficulty medium">Medium</span>
+                    </div>
+                    <a href="https://leetcode.com/problems/number-of-provinces/" target="_blank" class="btn btn-primary btn-sm">Solve Problem</a>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria (DSU)</h2>
+                <div class="success-criteria">
+                    <p class="mb-md font-semibold">When you hear:</p>
+                    <ul>
+                        <li>Connected Components</li>
+                        <li>Dynamic Connectivity</li>
+                        <li>Network Connections</li>
+                    </ul>
+                    <p class="mt-md font-semibold">Think: DSU / Union Find</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>📚 Part B: Weak Topic Revision</h2>
+                <div class="theory-content">
+                    <h3>Goal</h3>
+                    <p>Fix weaknesses before Mock OA and Final Assessment.</p>
+                    <h4>Option A: If Graphs are Weak</h4>
+                    <p><strong>Revise:</strong> BFS, DFS, Number of Islands, Course Schedule</p>
+                    <p><strong>Solve:</strong> Number of Islands, Flood Fill, Course Schedule</p>
+                    <h4>Option B: If Trees are Weak</h4>
+                    <p><strong>Revise:</strong> Traversals, BFS, BST</p>
+                    <p><strong>Solve:</strong> Level Order Traversal, Validate BST, Kth Smallest in BST</p>
+                    <h4>Option C: If DP is Weak</h4>
+                    <p><strong>Revise:</strong> State Definition, Recurrence Relation, Memoization, Tabulation</p>
+                    <p><strong>Solve:</strong> House Robber, Coin Change, Longest Common Subsequence</p>
+                    <h4>Option D: If Binary Search is Weak</h4>
+                    <p><strong>Revise:</strong> Binary Search Template, Lower Bound, Upper Bound, Binary Search on Answer</p>
+                    <p><strong>Solve:</strong> Search Rotated Sorted Array, Koko Eating Bananas, Capacity To Ship Packages</p>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h2>✅ Success Criteria</h2>
+                <div class="success-criteria">
+                    <p>By the end of Day 28:</p>
+                    <ul>
+                        <li>✅ DSU implemented from memory</li>
+                        <li>✅ Weakest topic revised</li>
+                        <li>✅ Ready for Day 29 Mock OA</li>
+                        <li>✅ Ready for Day 30 Final Assessment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h2>📝 Quiz</h2>
+                <div id="quiz-container"></div>
+                <div class="text-center mt-lg">
+                    <button id="submit-quiz" class="btn btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                    <div id="quiz-result" class="mt-md hidden"></div>
+                </div>
+            </div>
+
+            <div class="notes-section">
+                <h2>📝 Notes</h2>
+                <textarea id="notes-textarea" class="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <div id="notes-status" class="notes-status"></div>
+            </div>
+
+            <div class="complete-section">
+                <h2>🎉 Mark Day as Complete</h2>
+                <button id="complete-btn" class="complete-btn" onclick="completeDay()">Mark Day 28 as Complete</button>
+                <div id="complete-status" class="mt-md"></div>
+            </div>
+
+            <div class="navigation-buttons">
+                <a href="day-27-trie-backtracking.html" class="btn btn-secondary nav-btn">← Previous Day</a>
+                <a href="day-29-mock-oa.html" class="btn btn-primary nav-btn">Next Day →</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/notes.js"></script>
+    <script src="../js/progress.js"></script>
+    <script>
+        const DAY_ID = 28;
+        const DAY_TITLE = 'Union Find (DSU) + Weak Topic Revision';
+        document.addEventListener('DOMContentLoaded', async () => {
+            await loadQuiz(DAY_ID);
+            await loadNotes(DAY_ID);
+            await checkDayCompletion(DAY_ID);
+            setupNotesAutoSave(DAY_ID);
+        });
+    </script>
+</body>
+</html>

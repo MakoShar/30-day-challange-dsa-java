@@ -1,0 +1,1597 @@
+Day 1: Arrays Fundamentals
+Goal
+
+Understand what arrays are and how they are used to store and access data efficiently.
+
+Study (45-60 min)
+
+Learn:
+
+Array declaration
+Array initialization
+Traversal
+Insertion
+Deletion
+Time Complexity of array operations
+Static vs Dynamic Arrays
+Why ArrayList exists
+
+Java Concepts:
+
+int[]
+ArrayList<Integer>
+Practice (Implementation)
+
+Implement from scratch:
+
+Traverse an array
+Find maximum element
+Find minimum element
+Reverse an array
+Rotate an array by K positions
+Practice Platform
+
+LeetCode:
+
+Running Sum of 1D Array
+Richest Customer Wealth
+Find Pivot Index
+
+HackerRank:
+
+Arrays DS
+2D Array DS
+Test (Important Questions)
+
+Without looking at notes:
+
+Two Sum
+Best Time to Buy and Sell Stock
+Contains Duplicate
+Success Criteria
+
+You should be able to:
+
+Explain array complexity
+Traverse arrays without help
+Solve Two Sum in under 15 minutes
+
+
+
+Day 2: Hashing
+Goal
+
+Learn how HashMap and HashSet reduce time complexity.
+
+Study
+
+Learn:
+
+Hashing concept
+Hash collisions
+HashMap
+HashSet
+Frequency counting
+
+Java Concepts:
+
+HashMap<Integer,Integer>
+HashSet<Integer>
+Practice
+
+Implement:
+
+Character frequency counter
+Number frequency counter
+Duplicate checker
+Practice Platform
+
+LeetCode:
+
+Valid Anagram
+Happy Number
+Intersection of Two Arrays
+
+HackerRank:
+
+HashSet examples
+Test
+Two Sum (HashMap solution)
+First Unique Character
+Longest Consecutive Sequence
+Success Criteria
+
+You should immediately recognize:
+
+Frequency problems
+Lookup problems
+Duplicate detection problems
+
+as HashMap problems.
+
+
+Day 3: Two Pointers
+Goal
+
+Learn how to optimize nested loops using two pointers.
+
+Study
+
+Learn:
+
+Left pointer
+Right pointer
+Opposite-direction pointers
+Same-direction pointers
+Practice
+
+Implement:
+
+Reverse array
+Move all zeros to end
+Remove duplicates from sorted array
+Practice Platform
+
+LeetCode:
+
+Valid Palindrome
+Two Sum II
+Reverse String
+Test
+Container With Most Water
+Squares of Sorted Array
+Remove Duplicates from Sorted Array
+Success Criteria
+
+You should identify situations where:
+
+Array is sorted
+Searching from both ends is useful
+
+
+
+Day 4: Sliding Window
+Goal
+
+Learn how to process subarrays efficiently.
+
+Study
+
+Learn:
+
+Fixed-size window
+Variable-size window
+Window expansion
+Window contraction
+Practice
+
+Implement:
+
+Sum of all windows of size K
+Maximum sum subarray of size K
+Practice Platform
+
+LeetCode:
+
+Maximum Average Subarray
+Maximum Vowels in a Substring
+Test
+Longest Substring Without Repeating Characters
+Longest Repeating Character Replacement
+Success Criteria
+
+You should recognize:
+
+Contiguous subarray
+Contiguous substring
+
+as sliding window hints.
+
+
+
+Day 5: Prefix Sum
+Goal
+
+Learn how to answer range queries efficiently.
+
+Study
+
+Learn:
+
+Prefix arrays
+Range sum formula
+Practice
+
+Implement:
+
+Prefix sum array
+Range sum query
+Practice Platform
+
+LeetCode:
+
+Range Sum Query
+Find Pivot Index
+Test
+Subarray Sum Equals K
+Continuous Subarray Sum
+Success Criteria
+
+You should immediately think:
+"Can I precompute information?"
+
+
+
+Day 6: Strings
+Goal
+
+Understand string manipulation, character operations, and common interview patterns.
+
+Study (45-60 min)
+
+Learn:
+
+String vs StringBuilder
+Immutable Strings
+Character Arrays
+ASCII values
+String methods
+length()
+substring()
+charAt()
+indexOf()
+Practice (Implementation)
+
+Implement:
+
+Reverse String
+Count Vowels
+Character Frequency Counter
+Palindrome Checker
+String Compression
+Practice Platform
+
+LeetCode:
+
+Reverse String
+Length of Last Word
+Longest Common Prefix
+
+HackerRank:
+
+Java Strings Introduction
+Java String Reverse
+Test (Important Questions)
+Valid Palindrome
+Roman to Integer
+Isomorphic Strings
+Success Criteria
+
+You should identify:
+
+String traversal
+Character counting
+Palindrome patterns
+
+without assistance.
+
+
+
+Day 7: Recursion
+Goal
+
+Understand how recursion works internally.
+
+Study
+
+Learn:
+
+Call Stack
+Base Case
+Recursive Case
+Recursion Tree
+Stack Overflow
+Practice (Implementation)
+
+Implement:
+
+Factorial
+Fibonacci
+Sum of N Numbers
+Power Function
+Reverse String using Recursion
+Practice Platform
+
+LeetCode:
+
+Fibonacci Number
+Power of Three
+Climbing Stairs
+Test
+Generate Parentheses
+Subsets
+Letter Combinations of a Phone Number
+Success Criteria
+
+You should be able to:
+
+Draw recursion trees
+Trace recursive calls manually
+
+
+
+Day 8: Linked List Basics
+Goal
+
+Understand dynamic memory structures and pointer-based thinking.
+
+Study
+
+Learn:
+
+Node
+Head
+Tail
+Traversal
+Insertion
+Deletion
+Practice (Implementation)
+
+Create your own Linked List class.
+
+Implement:
+
+Insert at Beginning
+Insert at End
+Delete Node
+Search Node
+Print List
+Practice Platform
+
+LeetCode:
+
+Linked List Cycle
+Middle of Linked List
+
+HackerRank:
+
+Insert Node
+Delete Node
+Test
+Reverse Linked List
+Middle of Linked List
+Linked List Cycle
+Success Criteria
+
+You should be able to write a Linked List from memory.
+
+
+
+Day 9: Advanced Linked List
+Goal
+
+Master the Fast-Slow Pointer pattern.
+
+Study
+
+Learn:
+
+Fast Pointer
+Slow Pointer
+Cycle Detection
+Merge Technique
+Practice (Implementation)
+
+Implement:
+
+Reverse List
+Find Middle
+Detect Cycle
+Practice Platform
+
+LeetCode:
+
+Merge Two Sorted Lists
+Remove Nth Node From End
+Test
+Palindrome Linked List
+Intersection of Two Linked Lists
+Sort List
+Success Criteria
+
+You should immediately recognize:
+
+Cycle problems
+Middle-node problems
+Palindrome linked-list problems
+
+as Fast-Slow Pointer patterns.
+
+
+Day 10: Stack
+Goal
+
+Learn LIFO processing and stack-based problem solving.
+
+Study
+
+Learn:
+
+Stack Operations
+Push
+Pop
+Peek
+Applications of Stack
+
+Java Concepts:
+
+Stack<Integer>
+Deque<Integer>
+Practice (Implementation)
+
+Implement:
+
+Stack using Array
+Stack using Linked List
+Practice Platform
+
+LeetCode:
+
+Valid Parentheses
+Baseball Game
+Backspace String Compare
+Test
+Min Stack
+Daily Temperatures
+Next Greater Element
+Success Criteria
+
+You should recognize:
+
+Matching brackets
+Undo operations
+Expression evaluation
+
+as stack problems.
+
+
+New Day 10.5: Bit Manipulation
+
+Goal
+Learn how binary representation helps solve problems efficiently.
+
+Study
+
+Learn:
+
+Binary numbers
+AND (&)
+OR (|)
+XOR (^)
+NOT (~)
+Left Shift (<<)
+Right Shift (>>)
+
+Understand:
+
+Odd/Even check
+Power of 2 check
+XOR properties
+Practice
+
+Implement:
+
+Check Odd/Even
+Count Set Bits
+Power of Two Checker
+Practice Platform
+
+LeetCode:
+
+Single Number
+Number of 1 Bits
+Counting Bits
+Test
+Missing Number
+Power of Two
+Single Number II
+Success Criteria
+
+You should understand:
+
+a ^ a = 0
+a ^ 0 = a
+
+and why XOR is used for finding unique elements.
+
+
+
+
+Day 11: Monotonic Stack
+Goal
+
+Learn how to solve "next greater/smaller" type problems efficiently.
+
+Study (45-60 min)
+
+Learn:
+
+Increasing Stack
+Decreasing Stack
+Why O(n²) becomes O(n)
+
+Understand:
+
+Next Greater Element Pattern
+Previous Greater Element Pattern
+Previous Smaller Element Pattern
+Practice (Implementation)
+
+Implement:
+
+Next Greater Element
+Previous Greater Element
+Previous Smaller Element
+Practice Platform
+
+LeetCode:
+
+Next Greater Element I
+Next Greater Element II
+Test (Important Questions)
+Daily Temperatures
+Online Stock Span
+Largest Rectangle in Histogram
+Success Criteria
+
+When you see:
+
+Find next greater/smaller element
+
+You should immediately think:
+
+Monotonic Stack
+
+
+
+Day 12: Queue & Deque
+Goal
+
+Understand FIFO processing and sliding window optimization.
+
+Study
+
+Learn:
+
+Queue
+Circular Queue
+Deque
+Queue Applications
+
+Java:
+
+Queue<Integer>
+LinkedList<Integer>
+
+Deque<Integer>
+ArrayDeque<Integer>
+Practice (Implementation)
+
+Implement:
+
+Queue using Array
+Queue using Linked List
+Circular Queue
+Practice Platform
+
+LeetCode:
+
+Number of Recent Calls
+Implement Queue using Stacks
+Test
+Dota2 Senate
+Sliding Window Maximum
+Design Circular Queue
+Success Criteria
+
+You should recognize:
+
+Scheduling
+Task processing
+Sliding windows
+
+as Queue/Deque problems.
+
+
+
+Day 13: Binary Search
+Goal
+
+Master the most important interview algorithm.
+
+Study
+
+Learn:
+
+Binary Search
+Search Space
+Lower Bound
+Upper Bound
+Practice (Implementation)
+
+Implement:
+
+Iterative Binary Search
+Recursive Binary Search
+Practice Platform
+
+LeetCode:
+
+Binary Search
+Search Insert Position
+Guess Number Higher or Lower
+Test
+First Bad Version
+Find Peak Element
+Search in Rotated Sorted Array
+Success Criteria
+
+You should instantly recognize:
+
+Sorted array
+Sorted answer space
+
+as Binary Search hints.
+
+
+
+Day 14: Binary Search Advanced
+Goal
+
+Learn Binary Search on Answer.
+
+Study
+
+Learn:
+
+Concept:
+
+Instead of searching values,
+search the answer itself.
+
+Examples:
+
+Minimum time
+Maximum capacity
+Minimum speed
+Practice Platform
+
+LeetCode:
+
+Koko Eating Bananas
+Capacity To Ship Packages Within D Days
+Minimum Eating Speed
+Test
+Split Array Largest Sum
+Aggressive Cows (GFG)
+Allocate Minimum Pages (GFG)
+Success Criteria
+
+When you see:
+
+Find minimum possible X
+
+or
+
+Find maximum possible X
+
+Think:
+
+Binary Search on Answer
+
+
+
+Day 15: Trees Fundamentals
+Goal
+
+Understand hierarchical data structures.
+
+Study
+
+Learn:
+
+Root
+Leaf
+Height
+Depth
+Parent
+Child
+Subtree
+
+Tree Traversals:
+
+Inorder
+Preorder
+Postorder
+Practice (Implementation)
+
+Implement from scratch:
+
+class TreeNode {
+    int val;
+    TreeNode left;
+    TreeNode right;
+}
+
+Implement:
+
+Inorder Traversal
+Preorder Traversal
+Postorder Traversal
+Practice Platform
+
+LeetCode:
+
+Binary Tree Inorder Traversal
+Binary Tree Preorder Traversal
+Binary Tree Postorder Traversal
+Test
+Same Tree
+Maximum Depth of Binary Tree
+Invert Binary Tree
+Success Criteria
+
+You should be able to:
+
+Draw a binary tree
+Explain every traversal
+Write recursive traversals without looking
+
+
+
+Day 16: Midway Assessment
+Goal
+
+Check whether you can identify patterns without hints.
+
+Rules
+No notes
+No ChatGPT
+No solution videos
+Maximum 25 min per question
+Total time: 3 Hours
+Section A (Easy)
+Two Sum
+Valid Anagram
+Valid Palindrome
+Section B (Medium)
+Longest Substring Without Repeating Characters
+Reverse Linked List
+Daily Temperatures
+Section C (Medium)
+Search in Rotated Sorted Array
+Maximum Depth of Binary Tree
+Assessment
+
+Score:
+
+8/8 → Excellent
+
+6-7/8 → Ready for next phase
+
+4-5/8 → Revisit weak topics
+
+Below 4 → Spend 2 days revising
+
+
+
+
+Day 17: Tree BFS
+Goal
+
+Learn level-order processing.
+
+Study
+
+Learn:
+
+Queue in Trees
+Level Order Traversal
+Breadth First Search
+
+Understand:
+
+Why DFS ≠ BFS
+Practice (Implementation)
+
+Implement:
+
+Level Order Traversal
+Level Count
+Tree Height using BFS
+Practice Platform
+
+LeetCode:
+
+Binary Tree Level Order Traversal
+Average of Levels in Binary Tree
+Binary Tree Right Side View
+Test
+Zigzag Level Order Traversal
+Minimum Depth of Binary Tree
+Maximum Width of Binary Tree
+Success Criteria
+
+When you hear:
+
+"Level by level"
+
+Think:
+
+BFS
+
+
+
+Day 18: Binary Search Tree (BST)
+Goal
+
+Learn ordered trees.
+
+Study
+
+BST Property:
+
+Left < Root < Right
+
+Learn:
+
+Search
+Insert
+Delete
+Inorder Traversal
+Practice (Implementation)
+
+Implement:
+
+Search BST
+Insert BST
+Delete BST
+Practice Platform
+
+LeetCode:
+
+Search in BST
+Insert into BST
+Range Sum BST
+Test
+Validate BST
+Kth Smallest Element
+Lowest Common Ancestor in BST
+Success Criteria
+
+You should understand:
+
+Why BST search is faster than array search.
+
+
+
+Day 19: Heap & Priority Queue
+Goal
+
+Master interview questions involving Top K elements.
+
+Study
+
+Learn:
+
+Min Heap
+Max Heap
+Priority Queue
+
+Java:
+
+PriorityQueue<Integer>
+Practice (Implementation)
+
+Implement:
+
+Min Heap
+Heap Insert
+Heap Delete
+Practice Platform
+
+LeetCode:
+
+Kth Largest Element
+Last Stone Weight
+Top K Frequent Elements
+Test
+K Closest Points to Origin
+Find Median from Data Stream
+Merge K Sorted Lists
+Success Criteria
+
+When you hear:
+
+"Top K"
+
+Think:
+
+Heap
+
+
+
+Day 20: Graph Basics
+Goal
+
+Understand graph representation.
+
+Study
+
+Learn:
+
+Vertex
+Edge
+Directed Graph
+Undirected Graph
+Weighted Graph
+
+Representations:
+
+Adjacency Matrix
+Adjacency List
+Practice (Implementation)
+
+Implement:
+
+Graph using Matrix
+Graph using List
+Practice Platform
+
+LeetCode:
+
+Find if Path Exists in Graph
+Number of Provinces
+Test
+DFS Traversal
+BFS Traversal
+Connected Components
+Success Criteria
+
+You should be able to draw a graph and convert it into an adjacency list.
+
+
+
+Day 21: Graph Traversal (BFS + DFS)
+Goal
+
+Learn the most important graph algorithms.
+
+Study
+
+Learn:
+
+DFS:
+
+Recursive
+Stack Based
+
+BFS:
+
+Queue Based
+Practice (Implementation)
+
+Implement:
+
+DFS
+BFS
+Practice Platform
+
+LeetCode:
+
+Flood Fill
+Max Area of Island
+Number of Islands
+Test
+Rotten Oranges
+Clone Graph
+Surrounded Regions
+Success Criteria
+
+When you see:
+
+Islands
+Components
+Connected Regions
+
+Think:
+
+BFS/DFS
+
+
+
+Day 22: Graph Advanced
+Goal
+
+Learn graph interview patterns.
+
+Study
+
+Learn:
+
+Cycle Detection
+Topological Sort
+DAG
+Practice (Implementation)
+
+Implement:
+
+Cycle Detection
+Topological Sort (Kahn's Algorithm)
+Practice Platform
+
+LeetCode:
+
+Course Schedule
+Course Schedule II
+Test
+Is Graph Bipartite?
+Detect Cycle in Directed Graph
+Alien Dictionary (GFG)
+
+
+Day 23: Greedy Algorithms
+Goal
+
+Learn when making the locally best choice leads to the globally best answer.
+
+Study (45–60 min)
+
+Learn:
+
+Greedy Choice Property
+Local vs Global Optimum
+Sorting + Greedy
+
+Recognize:
+
+Interval Problems
+Scheduling Problems
+Resource Allocation Problems
+Practice (Implementation)
+
+Implement:
+
+Activity Selection
+Job Scheduling (Basic)
+Practice Platform
+
+LeetCode:
+
+Assign Cookies
+Lemonade Change
+Jump Game
+Test (Important Questions)
+Gas Station
+Non-overlapping Intervals
+Partition Labels
+Success Criteria
+
+When you see:
+
+Maximize
+Minimize
+Schedule
+Intervals
+
+Think:
+
+Greedy
+
+
+Day 24: Dynamic Programming Fundamentals
+Goal
+
+Understand DP without memorizing solutions.
+
+Study
+
+Learn:
+
+Overlapping Subproblems
+Optimal Substructure
+Memoization
+Tabulation
+
+DP Process:
+
+Define State
+Find Recurrence
+Memoize
+Convert to Tabulation
+Practice (Implementation)
+
+Implement:
+
+Fibonacci Memoization
+Fibonacci Tabulation
+Climbing Stairs
+Practice Platform
+
+LeetCode:
+
+Climbing Stairs
+Min Cost Climbing Stairs
+House Robber
+Test
+House Robber II
+Frog Jump (GFG)
+Success Criteria
+
+You should understand:
+
+Why DP works, not just memorising code.
+
+
+
+Day 25: Dynamic Programming Intermediate
+Goal
+
+Master 1D DP patterns.
+
+Study
+
+Learn:
+
+State Transition
+Decision Making
+Practice Platform
+
+LeetCode:
+
+Coin Change
+Decode Ways
+Maximum Product Subarray
+Test
+Partition Equal Subset Sum
+Combination Sum IV
+Integer Break
+Success Criteria
+
+You should be able to derive transitions yourself.
+
+
+
+Day 26: Dynamic Programming Advanced
+Goal
+
+Learn 2D DP.
+
+Study
+
+Learn:
+
+Grid DP
+String DP
+Practice Platform
+
+LeetCode:
+
+Unique Paths
+Unique Paths II
+Longest Common Subsequence
+Test
+Edit Distance
+Longest Palindromic Subsequence
+0/1 Knapsack (GFG)
+Success Criteria
+
+You should recognize:
+
+Matrix
+Strings
+Sequence Matching
+
+as DP problems.
+
+
+
+Day 27: Trie + Backtracking
+Goal
+
+Learn one specialised data structure and one important interview pattern.
+
+Part A: Trie
+Study
+
+Learn:
+
+Prefix Tree
+Insert
+Search
+StartsWith
+Time Complexity of Trie Operations
+Trie vs HashMap
+Understand
+
+When Tries are useful:
+
+Autocomplete
+Dictionary search
+Prefix matching
+Search suggestions
+Practice (Implementation)
+
+Implement Trie from scratch:
+
+class Trie {
+    TrieNode root;
+
+    void insert(String word)
+    boolean search(String word)
+    boolean startsWith(String prefix)
+}
+Practice Platform
+
+LeetCode:
+
+Implement Trie (Prefix Tree)
+Design Add and Search Words Data Structure
+Longest Common Prefix
+Test
+Implement Trie
+Word Dictionary
+Search Suggestions System (observe solution if difficult)
+Part B: Backtracking
+Study
+
+Learn:
+
+Choose
+Explore
+Undo
+
+Understand:
+
+Choose
+↓
+Explore
+↓
+Backtrack
+↓
+Try next option
+
+Common patterns:
+
+Generate all subsets
+Generate all permutations
+Find all combinations
+Constraint satisfaction
+Practice (Implementation)
+
+Implement:
+
+Generate Subsets
+Generate Permutations
+Practice Platform
+
+LeetCode:
+
+Subsets
+Permutations
+Combination Sum
+Test (Important Questions)
+N Queens
+Word Search
+Palindrome Partitioning
+Success Criteria
+Trie
+
+When you hear:
+
+Prefix
+Autocomplete
+Dictionary
+
+Think:
+
+Trie
+
+Backtracking
+
+When you hear:
+
+Generate all possible
+Find all combinations
+Find all arrangements
+
+Think:
+Backtracking
+
+
+Day 28: Union Find (DSU) + Weak Topic Revision
+Goal
+
+Learn a powerful graph technique used in connectivity problems and strengthen your weakest area before the final mock assessments.
+
+This day acts as a buffer day to maximize your placement readiness.
+
+Part A: Union Find (DSU)
+Goal
+
+Learn how to efficiently manage connected components.
+
+Study (45–60 min)
+
+Learn:
+
+Parent Array
+Find Operation
+Union Operation
+Path Compression
+Union by Rank / Size
+Understand
+
+DSU answers:
+
+Are these nodes connected?
+
+very efficiently.
+
+Practice (Implementation)
+
+Implement from scratch:
+
+class DSU {
+    int[] parent;
+    int[] rank;
+
+    int find(int x)
+    void union(int x, int y)
+}
+
+Implement:
+
+Basic DSU
+Path Compression
+Union by Rank
+Practice Platform
+
+LeetCode:
+
+Number of Connected Components in an Undirected Graph
+Redundant Connection
+Test (Important Questions)
+Accounts Merge
+Number of Provinces (DSU Approach)
+Success Criteria
+
+When you hear:
+
+Connected Components
+Dynamic Connectivity
+Network Connections
+
+Think:
+
+DSU / Union Find
+
+Part B: Weak Topic Revision
+Goal
+
+Fix weaknesses before Mock OA and Final Assessment.
+
+Option A: If Graphs are Weak
+
+Revise:
+
+BFS
+DFS
+Number of Islands
+Course Schedule
+
+Solve:
+
+Number of Islands
+Flood Fill
+Course Schedule
+Option B: If Trees are Weak
+
+Revise:
+
+Traversals
+BFS
+BST
+
+Solve:
+
+Level Order Traversal
+Validate BST
+Kth Smallest in BST
+Option C: If DP is Weak
+
+Revise:
+
+State Definition
+Recurrence Relation
+Memoization
+Tabulation
+
+Solve:
+
+House Robber
+Coin Change
+Longest Common Subsequence
+Option D: If Binary Search is Weak
+
+Revise:
+
+Binary Search Template
+Lower Bound
+Upper Bound
+Binary Search on Answer
+
+Solve:
+
+Search Rotated Sorted Array
+Koko Eating Bananas
+Capacity To Ship Packages
+
+Success Criteria
+
+By the end of Day 28:
+
+✅ DSU implemented from memory
+
+✅ Weakest topic revised
+
+✅ Ready for Day 29 Mock OA
+
+✅ Ready for Day 30 Final Assessment
+
+
+
+Day 29: Full Mock Placement Round
+Goal
+
+Simulate an Online Assessment.
+
+Rules
+3 Hours
+No Notes
+No Hints
+No AI
+Questions
+
+Easy:
+
+Valid Anagram
+Best Time to Buy and Sell Stock
+
+Medium:
+
+Longest Substring Without Repeating Characters
+Reverse Linked List
+Binary Tree Level Order Traversal
+Number of Islands
+
+Medium-Hard:
+
+Course Schedule
+Coin Change
+Assessment
+
+7–8 Solved → Excellent
+
+5–6 Solved → Placement Ready
+
+3–4 Solved → Need More Practice
+
+
+After Day 29:
+
+Take one actual OA from:
+
+LeetCode Interview Assessment
+HackerRank Interview Preparation Kit
+
+Reason:
+
+Solving questions individually ≠ solving under OA pressure.
+
+
+
+
+Day 30: Final Assessment + Revision
+Goal
+
+Measure actual progress.
+
+Part A: Theory Review
+
+Revise:
+
+Arrays
+Strings
+Hashing
+Linked Lists
+Stack
+Queue
+Trees
+BST
+Heap
+Graphs
+DP
+
+Create a 1-page cheat sheet for each topic.
+
+Part B: Final Challenge
+
+Solve without looking at any solution:
+
+Two Sum
+Valid Palindrome
+Longest Substring Without Repeating Characters
+Reverse Linked List
+Valid Parentheses
+Search in Rotated Sorted Array
+Kth Largest Element in Array
+Binary Tree Level Order Traversal
+Number of Islands
+House Robber
+Longest Common Subsequence
+Course Schedule
+Final Outcome After Day 30
+
+You will have covered:
+
+Core Topics
+Arrays
+Strings
+Hashing
+Two Pointers
+Sliding Window
+Prefix Sum
+Recursion
+Linked List
+Stack
+Queue
+Binary Search
+Trees
+BST
+Heap
+Graphs
+Greedy
+DP
+Trie
+DSU
+Backtracking
+Bit Manipulation
+Problem Count
+
+Approx:
+
+120–160 solved problems
+Mostly Easy + Medium
+A few Hard exposure problems
+Placement Readiness
+
+Ready for:
+
+Tata Consultancy Services
+Infosys
+Wipro
+Accenture
+
+Good foundation for:
+
+Amazon
+Microsoft
+Atlassian
+
+After this month, stop learning new DSA topics and spend the next phase on:
+
+Mock interviews
+Medium problems
+Core CS (OS, DBMS, CN, OOP)
+AI/ML projects
