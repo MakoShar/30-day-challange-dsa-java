@@ -1,5 +1,39 @@
 // Firebase Authentication Module
 
+function getDefaultUserData(user, fallbackName = 'User') {
+    return {
+        profile: {
+            name: user.displayName || fallbackName,
+            email: user.email || '',
+            joinedAt: firebase.firestore.FieldValue.serverTimestamp()
+        },
+        progress: {
+            currentDay: 1,
+            completedDays: []
+        },
+        notes: {},
+        quiz: {},
+        streak: {
+            current: 0,
+            highest: 0,
+            lastActiveDate: null
+        }
+    };
+}
+
+async function ensureUserDocument(user, fallbackName = 'User') {
+    const userRef = db.collection('users').doc(user.uid);
+    const userDoc = await userRef.get();
+
+    if (userDoc.exists) {
+        return userDoc.data();
+    }
+
+    const defaultUserData = getDefaultUserData(user, fallbackName);
+    await userRef.set(defaultUserData);
+    return defaultUserData;
+}
+
 // Email/Password Registration
 async function handleEmailRegister(email, password, name) {
     try {
@@ -11,27 +45,13 @@ async function handleEmailRegister(email, password, name) {
         await user.updateProfile({ displayName: name });
 
         // Create user document in Firestore
-        await db.collection('users').doc(user.uid).set({
-            profile: {
-                name: name,
-                email: email,
-                joinedAt: firebase.firestore.FieldValue.serverTimestamp()
-            },
-            progress: {
-                currentDay: 1,
-                completedDays: []
-            },
-            notes: {},
-            quiz: {},
-            streak: {
-                current: 0,
-                highest: 0,
-                lastActiveDate: null
-            }
-        });
+        await ensureUserDocument(user, name);
 
         // Send email verification
         await user.sendEmailVerification();
+
+        // Update streak on first registration login
+        await updateStreak(user.uid);
 
         console.log('User registered successfully');
         window.location.href = '../dashboard/dashboard.html';
@@ -47,11 +67,8 @@ async function handleEmailLogin(email, password) {
         const userCredential = await auth.signInWithEmailAndPassword(email, password);
         const user = userCredential.user;
 
-        // Check if email is verified
-        if (!user.emailVerified) {
-            await auth.signOut();
-            throw new Error('Please verify your email before logging in. Check your inbox for the verification link.');
-        }
+        // Ensure user document exists before progress operations
+        await ensureUserDocument(user);
 
         // Update streak
         await updateStreak(user.uid);
@@ -71,33 +88,9 @@ async function handleGoogleLogin() {
         const userCredential = await auth.signInWithPopup(provider);
         const user = userCredential.user;
 
-        // Check if user document exists
-        const userDoc = await db.collection('users').doc(user.uid).get();
-
-        if (!userDoc.exists) {
-            // Create new user document
-            await db.collection('users').doc(user.uid).set({
-                profile: {
-                    name: user.displayName,
-                    email: user.email,
-                    joinedAt: firebase.firestore.FieldValue.serverTimestamp()
-                },
-                progress: {
-                    currentDay: 1,
-                    completedDays: []
-                },
-                notes: {},
-                quiz: {},
-                streak: {
-                    current: 0,
-                    highest: 0,
-                    lastActiveDate: null
-                }
-            });
-        } else {
-            // Update streak for existing user
-            await updateStreak(user.uid);
-        }
+        // Ensure user document exists and update streak
+        await ensureUserDocument(user);
+        await updateStreak(user.uid);
 
         console.log('Google login successful');
         window.location.href = '../dashboard/dashboard.html';
