@@ -11,17 +11,22 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            background:
+                radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.16), transparent 35%),
+                radial-gradient(circle at 85% 10%, rgba(255, 255, 255, 0.2), transparent 40%),
+                linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
             padding: var(--spacing-lg);
         }
 
         .auth-card {
-            background: var(--surface);
+            background: rgba(255, 255, 255, 0.95);
             border-radius: var(--radius-xl);
             padding: var(--spacing-2xl);
             width: 100%;
             max-width: 450px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25);
         }
 
         .auth-header {
@@ -36,6 +41,24 @@
 
         .auth-header p {
             color: var(--text-secondary);
+        }
+
+        .auth-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            justify-content: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .auth-chip {
+            background: #EFF6FF;
+            color: var(--primary-dark);
+            border: 1px solid #BFDBFE;
+            border-radius: 999px;
+            padding: 0.35rem 0.65rem;
+            font-size: var(--font-size-xs);
+            font-weight: 600;
         }
 
         .form-group {
@@ -100,6 +123,21 @@
             font-weight: 600;
         }
 
+        .btn-loading {
+            display: none;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .btn-spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.35);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
         .error-message {
             background-color: #FEF2F2;
             border: 1px solid var(--danger);
@@ -128,7 +166,12 @@
         <div class="auth-card">
             <div class="auth-header">
                 <h1>Welcome Back</h1>
-                <p>Sign in to continue your DSA journey</p>
+                <p>Sign in to continue your DSA journey with saved progress.</p>
+            </div>
+            <div class="auth-highlights">
+                <span class="auth-chip">📈 Progress Sync</span>
+                <span class="auth-chip">📝 Notes Backup</span>
+                <span class="auth-chip">🔥 Streak Tracking</span>
             </div>
 
             <div id="error-message" class="error-message"></div>
@@ -159,8 +202,9 @@
                     <input type="password" id="password" name="password" required placeholder="••••••••">
                 </div>
 
-                <button type="submit" class="btn btn-primary" style="width: 100%;">
-                    Sign In
+                <button id="login-submit-btn" type="submit" class="btn btn-primary" style="width: 100%;">
+                    <span class="btn-default-text">Sign In</span>
+                    <span class="btn-loading"><span class="btn-spinner"></span>Signing in...</span>
                 </button>
             </form>
 
@@ -178,15 +222,27 @@
     <script src="../js/firebase-config.js"></script>
     <script src="../js/auth.js"></script>
     <script>
+        redirectIfLoggedIn();
+
         document.getElementById('login-form').addEventListener('submit', async (e) => {
             e.preventDefault();
+            const submitBtn = document.getElementById('login-submit-btn');
+            const defaultText = submitBtn.querySelector('.btn-default-text');
+            const loadingText = submitBtn.querySelector('.btn-loading');
             const email = document.getElementById('email').value;
             const password = document.getElementById('password').value;
-            
+
+            submitBtn.disabled = true;
+            defaultText.style.display = 'none';
+            loadingText.style.display = 'inline-flex';
+
             try {
                 await handleEmailLogin(email, password);
             } catch (error) {
                 showError(error.message);
+                submitBtn.disabled = false;
+                defaultText.style.display = 'inline';
+                loadingText.style.display = 'none';
             }
         });
 

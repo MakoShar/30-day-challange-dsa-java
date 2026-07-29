@@ -16,6 +16,12 @@ firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.firestore();
 
+// Keep users signed in across browser sessions
+auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)
+  .catch((err) => {
+    console.log('Auth persistence setup failed:', err.message);
+  });
+
 // Enable persistence for offline support
 db.enablePersistence()
   .catch((err) => {
